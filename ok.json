@@ -1,0 +1,18 @@
+{
+  "Apps": [
+    {
+      "Name": "My Cool Game",
+      "Id": "com.company.game1",
+      "Icon": "https://yourwebsite.com/icon1.png",
+      "UrlAndroid": "https://play.google.com/store/apps/details?id=com.company.game1",
+      "UrlIOS": ""
+    },
+    {
+      "Name": "Another Game",
+      "Id": "com.company.game2",
+      "Icon": "https://yourwebsite.com/icon2.png",
+      "UrlAndroid": "https://play.google.com/store/apps/details?id=com.company.game2",
+      "UrlIOS": ""
+    }
+  ]
+}
